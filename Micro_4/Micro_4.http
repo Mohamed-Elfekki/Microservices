@@ -1,0 +1,6 @@
+@Micro_4_HostAddress = http://localhost:5229
+
+GET {{Micro_4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
